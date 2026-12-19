@@ -1,0 +1,14 @@
+{
+ "db_host": "127.0.0.1",
+ "db_name": "_049b40220527a1a3",
+ "db_password": "JmYeWWnJFr47BVn7",
+ "db_port": 3307,
+ "db_type": "mariadb",
+ "db_user": "_049b40220527a1a3",
+ "flow_server_secret": "5f5a6f16ca08bd3c6643f0cd366860a8fee3d3bef9088f14",
+ "installed_apps": [
+  "frappe",
+  "erpnext",
+  "hrms"
+ ]
+}
